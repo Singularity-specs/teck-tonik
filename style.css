@@ -5,26 +5,48 @@ body {
   display: flex;
   flex-direction: column;
   height: 100vh;
+  margin: 0;
+  justify-content: space-between;
 }
 
 .section1 {
     display: flex;
     border: 2px solid;
     flex-direction: column;
+    background-color: #1F2937;
+    justify-content: center;
 }
 
 .sec1dot1 {
     list-style-type: none;
     border: 2px solid;
     display: flex;
+    
+}
+
+.sstuff {
+    margin-left: auto;
+    color: #F9FAF8;
+    margin-right: 10px;
+}
+
+.gstuff {
+    display: flex;
+    margin-left: auto;
+    gap: 15px;
+    font-size: small;
 }
 
 .sec1dot2 {
     display: flex;
+    border: 2px solid;
+    color: #F9FAF8;
+    justify-content: space-around;
 }
 
 .section2 {
     display: flex;
+    justify-content: center;
     flex-direction: column;
     border: 2px solid;
 }
@@ -32,13 +54,21 @@ body {
 .sec2dot1 {
     border: 2px solid;
     display: flex;
+    margin: 0;
+    padding-left: 0;
+    align-items: center;
+    text-align: center;
     list-style-type: none;
+    gap: 12px;
+    border: 2px rgb(0, 89, 255);
 }
 
 .lisp {
     border: 2px solid;
     display: flex;
     flex-direction: column;
+    align-items: center;
+    font-size: smaller;
 }
 
 .section3 {
